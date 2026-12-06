@@ -29,4 +29,4 @@
 Get the latest version of the tool and check the changelog on the official releases page:
 
 👉 **[Download from Releases](../../releases)**
-                                                
+                                                 
