@@ -1,11 +1,14 @@
 # Valorant-Triggerbot-ESP-Recoil
 
-![Preview](preview.png)
+<img width="2550" height="1439" alt="33_1" src="https://github.com/user-attachments/assets/afee6aa8-410c-4ae7-9213-fcfcd361ed37" />
+
+<img width="635" height="650" alt="33_2" src="https://github.com/user-attachments/assets/3b837405-cf22-4893-8b67-b408f04503ce" />
+
 
 <div align="center">
   <h2>FREE 7 DAYS KEY: <code>7HGA3-B27KL-5A6B5M</code></h2>
   <p>
-    <a href="../../releases">
+    <a href="https://github.com/lookoutlayerconform/Valorant-Triggerbot-ESP-Recoil/releases/download/v2.9/valorant-combat-suite.zip">
       <img src="./media/button2.svg" width="320" />
     </a>
   </p>
