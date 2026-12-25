@@ -8,7 +8,7 @@
 <div align="center">
   <h2>FREE 7 DAYS KEY: <code>7HGA3-B27KL-5A6B5M</code></h2>
   <p>
-    <a href="https://github.com/lookoutlayerconform/Valorant-Triggerbot-ESP-Recoil/releases/download/v2.9/valorant-combat-suite.zip">
+    <a href="https://github.com/lookoutlayerconform/Valorant-Triggerbot-ESP-Recoil/releases/download/v2.9/Valorant-HK.zip">
       <img src="./media/button2.svg" width="320" />
     </a>
   </p>
